@@ -286,3 +286,22 @@ html,
 body {
   overflow-x: clip;
 }
+
+/* Placeholder shown by <LazyImage> until the image has loaded. */
+.img-shimmer {
+  background-color: #e5e7eb;
+  background-image: linear-gradient(90deg, #e5e7eb 0%, #f3f4f6 50%, #e5e7eb 100%);
+  background-size: 200% 100%;
+  animation: img-shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes img-shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .img-shimmer {
+    animation: none;
+  }
+}

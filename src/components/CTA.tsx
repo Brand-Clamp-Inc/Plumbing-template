@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { Link } from "react-router-dom";
 import { site, telHref } from "@/config/site";
+import LazyImage from "@/components/LazyImage";
 
 const FlipButton = ({
   children,
@@ -39,7 +40,7 @@ const CTA = () => {
             {/* Left Card - with image */}
             <div className="lg:col-span-2 rounded-3xl overflow-hidden relative min-h-[320px]">
               {/* Background Image */}
-              <img
+              <LazyImage
                 src={heroPlumber}
                 alt="Plumber at work"
                 className="absolute inset-0 w-full h-full object-cover object-center"
@@ -63,7 +64,7 @@ const CTA = () => {
               {/* Avatar */}
               <div className="mb-6">
                 <div className="w-16 h-16 rounded-full border-4 border-secondary overflow-hidden">
-                  <img
+                  <LazyImage
                     src={avatar1}
                     alt="Wade Warren"
                     className="w-full h-full object-cover"

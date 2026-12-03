@@ -21,6 +21,7 @@ import { ArrowUpRight, Briefcase, CheckCircle2, Clock3, Heart, MapPin, Shield, S
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { site } from "@/config/site";
+import LazyImage from "@/components/LazyImage";
 const stats = [{
   value: 18,
   suffix: "+",
@@ -197,7 +198,7 @@ const About = () => {
             {/* Hero Image with Stats */}
             <div className="relative">
               <div className="rounded-3xl overflow-hidden">
-                <img src={plumberTeam} alt="Quality Plumbing Service" className="w-full h-[400px] lg:h-[500px] object-cover" />
+                <LazyImage src={plumberTeam} alt="Quality Plumbing Service" className="w-full h-[400px] lg:h-[500px] object-cover" />
               </div>
 
               {/* Stats Overlay */}
@@ -259,7 +260,7 @@ const About = () => {
                           : 'opacity-0 translate-y-8'
                         }`}>
                         <div className="rounded-2xl overflow-hidden">
-                          <img src={item.image} alt={item.title} className="w-full h-64 object-cover" />
+                          <LazyImage src={item.image} alt={item.title} className="w-full h-64 object-cover" />
                         </div>
                         {item.position === 'left' && <div className="mt-6 lg:block hidden">
                           <h4 className="text-white font-bold mb-2">{item.title === "Our Journey" || item.title === `${site.name} Overview` ? item.title : ""}</h4>
@@ -342,7 +343,7 @@ const About = () => {
             <FadeIn>
               <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
                 <div className="rounded-2xl overflow-hidden">
-                  <img src={mission} alt="Our Mission" className="w-full h-80 lg:h-96 object-cover" />
+                  <LazyImage src={mission} alt="Our Mission" className="w-full h-80 lg:h-96 object-cover" />
                 </div>
                 <div>
                   <h3 className="text-black font-bold mb-4">Our Mission</h3>
@@ -374,7 +375,7 @@ const About = () => {
                   </ul>
                 </div>
                 <div className="rounded-2xl overflow-hidden">
-                  <img src={vision} alt="Our Vision" className="w-full h-80 lg:h-96 object-cover" />
+                  <LazyImage src={vision} alt="Our Vision" className="w-full h-80 lg:h-96 object-cover" />
                 </div>
               </div>
             </FadeIn>
@@ -394,7 +395,7 @@ const About = () => {
             {teamMembers.map((member, index) => <FadeIn key={index} delay={index * 80}>
               <div className="bg-white rounded-2xl p-6 transition-all duration-300 group">
                 <div className="rounded-xl overflow-hidden mb-4 group-hover:bg-accent bg-[#E8ECF4]">
-                  <img src={member.image} alt={member.name} className="h-[460px] object-cover group-hover:scale-105 transition-all duration-300" />
+                  <LazyImage src={member.image} alt={member.name} className="h-[460px] object-cover group-hover:scale-105 transition-all duration-300" />
                 </div>
                 <h5 className="text-secondary font-bold transition-colors">{member.name}</h5>
                 <p className="text-muted-foreground text-base transition-colors">{member.role}</p>

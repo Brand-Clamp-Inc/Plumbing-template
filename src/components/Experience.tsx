@@ -3,6 +3,7 @@ import CounterAnimation from "@/components/CounterAnimation";
 import FadeIn from "@/components/FadeIn";
 import { Link } from "react-router-dom";
 import { site } from "@/config/site";
+import LazyImage from "@/components/LazyImage";
 
 const stats = [{
   number: 18,
@@ -60,7 +61,7 @@ const Experience = () => {
         <FadeIn delay={200}>
           <div className="relative">
             <div className="rounded-3xl overflow-hidden max-h-[500px]">
-              <img src={plumberTeam} alt={`${site.name} plumber with customer`} className="w-full h-auto object-cover" />
+              <LazyImage src={plumberTeam} alt={`${site.name} plumber with customer`} width={605} height={472} className="w-full h-auto object-cover" />
             </div>
           </div>
         </FadeIn>

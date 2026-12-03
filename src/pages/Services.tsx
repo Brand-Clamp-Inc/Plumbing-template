@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import { services } from "@/data/services";
 import { Link } from "react-router-dom";
+import LazyImage from "@/components/LazyImage";
 const Services = () => {
   return <div className="min-h-screen">
     <Header />
@@ -33,7 +34,7 @@ const Services = () => {
               <div className="group cursor-pointer transition-all bg-[#f3f3f6] rounded-xl hover:bg-primary h-full px-[30px] py-[28px] duration-300">
                 {/* Image */}
                 <div className="overflow-hidden mb-6 rounded-md min-h-[340px] max-h-[340px]">
-                  <img src={service.image} alt={service.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 rounded-md" />
+                  <LazyImage src={service.image} alt={service.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 rounded-md" />
                 </div>
 
                 {/* Content */}

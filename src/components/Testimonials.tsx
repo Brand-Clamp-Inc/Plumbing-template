@@ -2,6 +2,7 @@ import avatar1 from "@/assets/avatar-1.jpg";
 import avatar2 from "@/assets/avatar-2.jpg";
 import avatar3 from "@/assets/avatar-3.jpg";
 import FadeIn from "@/components/FadeIn";
+import LazyImage from "@/components/LazyImage";
 
 const testimonials = [{
   name: "Esther Steward",
@@ -37,7 +38,7 @@ const TestimonialCard = ({
   avatar
 }: typeof testimonials[0]) => <div className="bg-white rounded-2xl p-6 min-w-[320px] max-w-[320px] flex-shrink-0">
     <div className="flex items-center gap-3 mb-4">
-      <img src={avatar} alt={name} className="w-12 h-12 rounded-full object-cover" />
+      <LazyImage loading="eager" src={avatar} alt={name} className="w-12 h-12 rounded-full object-cover" />
       <div>
         <h6 className="font-semibold text-base text-secondary">{name}</h6>
         <p className="text-muted-foreground text-sm">{location}</p>

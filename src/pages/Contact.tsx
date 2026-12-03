@@ -22,6 +22,7 @@ import { Link, useLocation } from "react-router-dom";
 import { toast } from "sonner";
 import type { QuoteData } from "./QuoteCalculator";
 import { mailtoHref, mapsUrl, site, telHref } from "@/config/site";
+import LazyImage from "@/components/LazyImage";
 
 const contactInfo = [
   {
@@ -265,7 +266,7 @@ const Contact = () => {
             <div className="grid lg:grid-cols-2 gap-12 mx-auto">
               {/* Image */}
               <div className="rounded-2xl overflow-hidden">
-                <img
+                <LazyImage
                   src={contact}
                   alt="Plumber at work"
                   className="w-full h-full object-cover min-h-[400px]"

@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { CheckCircle, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
 import { site, telHref } from "@/config/site";
+import LazyImage from "@/components/LazyImage";
 
 const FlipButton = ({
   children
@@ -81,11 +82,11 @@ const About = () => {
         <FadeIn className="h-[90%]">
           <div className="relative h-full">
             <div className="rounded-3xl h-full overflow-hidden">
-              <img src={heroPlumber} alt={`${site.name} professional team`} className="h-auto w-full object-cover" />
+              <LazyImage src={heroPlumber} alt={`${site.name} professional team`} width={550} height={550} className="h-auto w-full object-cover" />
             </div>
             {/* Experience Badge */}
             <div className="absolute -bottom-12 w-[240px] h-[240px] -left-12 overflow-hidden rounded-xl text-white">
-              <img src={teamPlumber} alt={`${site.name} professional team`} className="h-full object-cover " />
+              <LazyImage src={teamPlumber} alt={`${site.name} professional team`} className="h-full object-cover " />
             </div>
           </div>
         </FadeIn>

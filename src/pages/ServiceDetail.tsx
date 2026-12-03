@@ -22,6 +22,7 @@ import heroGrid3 from "@/assets/hero-grid-3.jpg";
 import plumberTeam from "@/assets/plumber-team.jpg";
 import { useAuth } from "@/hooks/useAuth";
 import { useUserProfile } from "@/hooks/useUserProfile";
+import LazyImage from "@/components/LazyImage";
 
 // Validation schemas
 const nameSchema = z.string().trim().min(1, "Name is required").max(100, "Name must be less than 100 characters");
@@ -309,7 +310,7 @@ const ServiceDetail = () => {
           {/* Hero Image */}
           <FadeIn delay={200}>
             <div className="rounded-xl overflow-hidden">
-              <img
+              <LazyImage
                 src={service.image}
                 alt={service.title}
                 className="w-full h-[400px] md:h-[500px] object-cover"
@@ -410,7 +411,7 @@ const ServiceDetail = () => {
                     {/* Right - Image */}
                     <FadeIn delay={200}>
                       <div className="rounded-xl overflow-hidden">
-                        <img
+                        <LazyImage
                           src={plumberTeam}
                           alt="Service Benefits"
                           className="w-full h-[400px] object-cover"

@@ -9,6 +9,7 @@ import heroGrid5 from "@/assets/hero-grid-5.jpg";
 import heroGrid6 from "@/assets/hero-grid-6.jpg";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import LazyImage from "@/components/LazyImage";
 const FlipButton = ({
   children,
   variant = "light"
@@ -100,9 +101,9 @@ const Hero = () => {
           }}>
             <div className="flex items-center">
               <div className="flex -space-x-3">
-                <img src={avatar1} alt="Client 1" className="w-12 h-12 rounded-full border-2 border-secondary object-cover" />
-                <img src={avatar2} alt="Client 2" className="w-12 h-12 rounded-full border-2 border-secondary object-cover" />
-                <img src={avatar3} alt="Client 3" className="w-12 h-12 rounded-full border-2 border-secondary object-cover" />
+                <LazyImage loading="eager" src={avatar1} alt="Client 1" className="w-12 h-12 rounded-full border-2 border-secondary object-cover" />
+                <LazyImage loading="eager" src={avatar2} alt="Client 2" className="w-12 h-12 rounded-full border-2 border-secondary object-cover" />
+                <LazyImage loading="eager" src={avatar3} alt="Client 3" className="w-12 h-12 rounded-full border-2 border-secondary object-cover" />
                 <div className="w-12 h-12 rounded-full bg-tertiary flex items-center justify-center text-primary text-sm font-bold border-2 border-secondary">
                   4.3k
                 </div>
@@ -122,14 +123,14 @@ const Hero = () => {
           {/* Left Column - slides down continuously */}
           <div className="flex flex-col gap-4 animate-marquee-down">
             {[...leftColumnImages, ...leftColumnImages].map((image, index) => <div key={index} className="overflow-hidden flex-shrink-0">
-              <img src={image.src} alt={image.alt} className={`w-50 h-50 object-cover ${image.className}`} />
+              <LazyImage loading="eager" src={image.src} alt={image.alt} className={`w-50 h-50 object-cover ${image.className}`} />
             </div>)}
           </div>
 
           {/* Right Column - slides up continuously */}
           <div className="flex flex-col gap-4 animate-marquee-up mt-8">
             {[...rightColumnImages, ...rightColumnImages].map((image, index) => <div key={index} className="overflow-hidden flex-shrink-0">
-              <img src={image.src} alt={image.alt} className={`w-50 h-50 object-cover ${image.className}`} />
+              <LazyImage loading="eager" src={image.src} alt={image.alt} className={`w-50 h-50 object-cover ${image.className}`} />
             </div>)}
           </div>
         </div>

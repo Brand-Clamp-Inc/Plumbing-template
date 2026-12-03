@@ -8,6 +8,7 @@ import { useBlog, usePublishedBlogs } from "@/hooks/useBlogs";
 import DOMPurify from "dompurify";
 import { getShareLinks } from "@/lib/share";
 import { Link, useParams } from "react-router-dom";
+import LazyImage from "@/components/LazyImage";
 
 const BlogDetail = () => {
   const { slug } = useParams();
@@ -65,7 +66,7 @@ const BlogDetail = () => {
 
             {/* Main Image */}
             <div className="rounded-3xl overflow-hidden mb-8">
-              <img
+              <LazyImage
                 src={post.image_url || plumberTeam}
                 alt={post.title}
                 className="w-full h-[400px] lg:h-[500px] object-cover"
@@ -126,7 +127,7 @@ const BlogDetail = () => {
                       </p>
                     </div>
                     <div className="rounded-2xl overflow-hidden">
-                      <img
+                      <LazyImage
                         src={heroGrid2}
                         alt="Plumber at work"
                         className="w-full h-full object-cover"
@@ -172,7 +173,7 @@ const BlogDetail = () => {
                     <Link to={`/blog/${relatedPost.slug}`}>
                       <article className="group cursor-pointer bg-inherit">
                         <div className="relative rounded-2xl overflow-hidden mb-4">
-                          <img
+                          <LazyImage
                             src={relatedPost.image_url || plumberTeam}
                             alt={relatedPost.title}
                             className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"

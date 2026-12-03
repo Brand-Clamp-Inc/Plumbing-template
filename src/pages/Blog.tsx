@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import { usePublishedBlogs } from "@/hooks/useBlogs";
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import LazyImage from "@/components/LazyImage";
 
 const categories = ["All", "Latest", "Popular", "Plumbing Tips", "Tips & Tricks"];
 const Blog = () => {
@@ -65,7 +66,7 @@ const Blog = () => {
               <div className="bg-[#F4F4F7] rounded-3xl overflow-hidden">
                 <div className="grid lg:grid-cols-2 gap-12">
                   <div className="relative pl-12 py-10">
-                    <img src={featuredPost.image_url || plumberTeam} alt={featuredPost.title} className="w-full h-[420px] object-cover rounded-2xl" />
+                    <LazyImage src={featuredPost.image_url || plumberTeam} alt={featuredPost.title} className="w-full h-[420px] object-cover rounded-2xl" />
                     <span className="absolute top-16 left-16 bg-tertiary text-primary text-sm font-medium px-4 py-1 rounded-full">
                       {featuredPost.category}
                     </span>
@@ -105,7 +106,7 @@ const Blog = () => {
               <Link to={`/blog/${post.slug}`}>
                 <article className="group cursor-pointer bg-inherit">
                   <div className="relative rounded-2xl overflow-hidden mb-4">
-                    <img src={post.image_url || plumberTeam} alt={post.title} className="w-full h-[340px] object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <LazyImage src={post.image_url || plumberTeam} alt={post.title} className="w-full h-[340px] object-cover group-hover:scale-105 transition-transform duration-500" />
                     <span className="absolute top-4 left-4 bg-tertiary text-primary text-xs font-medium px-3 py-1 rounded-full">
                       {post.category}
                     </span>

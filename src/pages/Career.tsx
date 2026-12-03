@@ -13,6 +13,7 @@ import { ArrowUpRight, Briefcase, CheckCircle2, Loader2, MapPin } from "lucide-r
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { z } from "zod";
+import LazyImage from "@/components/LazyImage";
 
 // Validation schemas
 const nameSchema = z.string().trim().min(1, "Name is required").max(100);
@@ -198,7 +199,7 @@ const Career = () => {
               <FadeIn>
                 {/* Hero Image */}
                 <div className="rounded-2xl overflow-hidden mb-12">
-                  <img
+                  <LazyImage
                     src={heroPlumber}
                     alt={job.title}
                     className="w-full h-[300px] md:h-[400px] object-cover"

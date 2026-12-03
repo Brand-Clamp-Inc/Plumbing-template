@@ -11,6 +11,7 @@ import work3 from "@/assets/work-3.png";
 import work4 from "@/assets/work-4.png";
 import work5 from "@/assets/work-5.png";
 import work6 from "@/assets/work-6.png";
+import LazyImage from "@/components/LazyImage";
 
 const works = [
   {
@@ -81,7 +82,7 @@ const Work = () => {
                 <Link to={`/work/${work.slug}`} className="group cursor-pointer block">
                   {/* Image */}
                   <div className="overflow-hidden rounded-2xl mb-6">
-                    <img
+                    <LazyImage
                       src={work.image}
                       alt={work.title}
                       className="w-full h-[420px] object-cover transition-transform duration-500 group-hover:scale-110"

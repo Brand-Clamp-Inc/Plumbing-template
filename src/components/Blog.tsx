@@ -3,6 +3,7 @@ import FadeIn from "@/components/FadeIn";
 import { usePublishedBlogs } from "@/hooks/useBlogs";
 import { Link } from "react-router-dom";
 import { Button } from "./ui/button";
+import LazyImage from "@/components/LazyImage";
 
 const Blog = () => {
   const { data: blogs, isLoading } = usePublishedBlogs();
@@ -31,7 +32,7 @@ const Blog = () => {
                 <Link to={`/blog/${post.slug}`}>
                   <article className="group cursor-pointer bg-inherit">
                     <div className="relative rounded-2xl overflow-hidden mb-4">
-                      <img
+                      <LazyImage
                         src={post.image_url || plumberTeam}
                         alt={post.title}
                         className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500"

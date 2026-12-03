@@ -4,6 +4,7 @@ import drainCleaning from "@/assets/drain-cleaning.jpg";
 import FadeIn from "@/components/FadeIn";
 import { ArrowUpRight } from "lucide-react";
 import { useState } from "react";
+import LazyImage from "@/components/LazyImage";
 
 const projects = [
   {
@@ -70,7 +71,7 @@ const FeaturedWorks = () => {
                 onMouseEnter={() => setHoveredIndex(index)}
                 onMouseLeave={() => setHoveredIndex(null)}
               >
-                <img
+                <LazyImage
                   src={project.image}
                   alt={project.title}
                   className="w-full h-80 object-cover"
