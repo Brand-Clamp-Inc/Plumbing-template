@@ -20,6 +20,7 @@ import { useCareers } from "@/hooks/useCareers";
 import { ArrowUpRight, Briefcase, CheckCircle2, Clock3, Heart, MapPin, Shield, ShieldCheck, Users, Zap } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import { site } from "@/config/site";
 const stats = [{
   value: 18,
   suffix: "+",
@@ -44,25 +45,25 @@ const stats = [{
 const timelineData = [{
   year: "1996",
   title: "Company Establishment",
-  description: "Aquafix started as a small local plumbing business and has grown into a trusted name in the industry. With decades of experience, we've earned a reputation for delivering reliable and high-quality plumbing services.",
+  description: `${site.name} started as a small local plumbing business and has grown into a trusted name in the industry. With decades of experience, we've earned a reputation for delivering reliable and high-quality plumbing services.`,
   image: heroGrid1,
   position: "left"
 }, {
   year: "2005",
   title: "Our Journey",
-  description: "Aquafix began with a simple goal of providing exceptional plumbing solutions. Over the years, we've built a strong reputation for reliability, quality, and customer satisfaction, becoming a leader in the plumbing industry.",
+  description: `${site.name} began with a simple goal of providing exceptional plumbing solutions. Over the years, we've built a strong reputation for reliability, quality, and customer satisfaction, becoming a leader in the plumbing industry.`,
   image: heroGrid2,
   position: "right"
 }, {
   year: "2012",
   title: "Our Story",
-  description: "From humble beginnings, Aquafix has evolved into a respected plumbing service provider. With years of expertise, we specialize in offering dependable services, focusing on excellence and care for our customers.",
+  description: `From humble beginnings, ${site.name} has evolved into a respected plumbing service provider. With years of expertise, we specialize in offering dependable services, focusing on excellence and care for our customers.`,
   image: heroGrid3,
   position: "left"
 }, {
   year: "2024",
-  title: "Aquafix Overview",
-  description: "Aquafix began as a local plumbing business and quickly grew into a well-known provider of expert services. Our focus on quality, reliability, and customer satisfaction has made us a trusted name in the industry.",
+  title: `${site.name} Overview`,
+  description: `${site.name} began as a local plumbing business and quickly grew into a well-known provider of expert services. Our focus on quality, reliability, and customer satisfaction has made us a trusted name in the industry.`,
   image: heroGrid4,
   position: "right"
 }];
@@ -202,7 +203,7 @@ const About = () => {
               {/* Stats Overlay */}
               <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 bg-white rounded-2xl shadow-xl px-8 py-6">
                 <div className="flex divide-x divide-gray-200">
-                  {stats.map((stat, index) => <div key={index} className="px-6 first:pl-0 last:pr-0 text-center">
+                  {stats.map((stat, index) => <div key={index} className="px-3 sm:px-6 first:pl-0 last:pr-0 text-center">
                     <div className="flex items-baseline justify-center gap-0.5 text-4xl md:text-5xl font-bold mb-1 text-primary">
                       <CounterAnimation
                         target={stat.value}
@@ -261,8 +262,8 @@ const About = () => {
                           <img src={item.image} alt={item.title} className="w-full h-64 object-cover" />
                         </div>
                         {item.position === 'left' && <div className="mt-6 lg:block hidden">
-                          <h4 className="text-white font-bold mb-2">{item.title === "Our Journey" || item.title === "Aquafix Overview" ? item.title : ""}</h4>
-                          {(item.title === "Our Journey" || item.title === "Aquafix Overview") && <p className="text-white/60 text-sm">{item.description}</p>}
+                          <h4 className="text-white font-bold mb-2">{item.title === "Our Journey" || item.title === `${site.name} Overview` ? item.title : ""}</h4>
+                          {(item.title === "Our Journey" || item.title === `${site.name} Overview`) && <p className="text-white/60 text-sm">{item.description}</p>}
                         </div>}
                       </div>
 
@@ -346,7 +347,7 @@ const About = () => {
                 <div>
                   <h3 className="text-black font-bold mb-4">Our Mission</h3>
                   <p className="text-muted-foreground mb-8 font-semibold text-justify leading-relaxed">
-                    At Aquafix, our mission is to provide top-quality plumbing services that ensure the safety, functionality, and efficiency. We are committed to delivering exceptional customer service, reliable solutions, and expert craftsmanship.
+                    At {site.name}, our mission is to provide top-quality plumbing services that ensure the safety, functionality, and efficiency. We are committed to delivering exceptional customer service, reliable solutions, and expert craftsmanship.
                   </p>
                   <ul className="space-y-4">
                     {missionFeatures.map((feature, index) => <li key={index} className="flex items-start gap-3">

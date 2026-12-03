@@ -9,6 +9,16 @@ Built with Vite, React 18, TypeScript, Tailwind CSS 3, shadcn/ui and Supabase.
 - Auth (`/auth`) with email + password via Supabase Auth.
 - Dashboard (`/dashboard`): contacts, quote requests, service inquiries, blogs (rich-text editor), careers, job applications, profile. Admin access via the `has_role` database function.
 
+## Rebrand for a prospect
+
+1. Edit `src/config/site.ts`: company name, phone, email, address, contact person, social URLs (empty = hidden).
+2. Edit `<title>` and the `og:` / `twitter:` meta tags in `index.html`.
+3. `npm run build` and deploy.
+
+`showAccountLinks` (default `false`) hides Sign In / Dashboard from the public header. The `/auth` and
+`/dashboard` routes still exist. Blog posts fall back to demo posts in `src/data/demoBlogs.ts` while the
+database has none.
+
 ## Requirements
 
 - Node.js 20+ (tested with Node 24) and npm.

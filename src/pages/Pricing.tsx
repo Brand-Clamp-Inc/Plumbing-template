@@ -7,13 +7,13 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
 
-// FlipButton component
+// Visual-only: rendered inside a <button>, so it must not be a button itself.
 const FlipButton = ({
   children,
 }: {
   children: React.ReactNode;
 }) => {
-  return <button className="group w-full relative px-8 py-4 bg-white border-secondary rounded-full overflow-hidden border">
+  return <span className="group block w-full relative px-8 py-4 bg-white border-secondary rounded-full overflow-hidden border">
     <span className="relative block overflow-hidden h-6">
       <span className="block transition-transform text-center duration-300 group-hover:-translate-y-full text-secondary font-semibold">
         {children}
@@ -22,7 +22,7 @@ const FlipButton = ({
         {children}
       </span>
     </span>
-  </button>;
+  </span>;
 };
 
 const pricingPlans = {
@@ -121,7 +121,7 @@ const faqs = [
   {
     question: "How Much Does A Plumber Charge Per Hour?",
     answer:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat.\n\nAenean faucibus nibh et justo cursus id rutrum lorem imperdiet. Nunc ut sem vitae risus tristique posuere.",
+      "Most jobs are billed at a flat rate quoted before work begins, so you know the price up front. Hourly work is charged per our plans above, and emergency or after-hours calls may carry an extra fee. Use our quote calculator for an instant estimate.",
   },
   {
     question: "What Kind Of Work Can A Handyman Do?",

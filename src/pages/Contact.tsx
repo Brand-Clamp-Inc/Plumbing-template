@@ -21,28 +21,29 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { toast } from "sonner";
 import type { QuoteData } from "./QuoteCalculator";
+import { mailtoHref, mapsUrl, site, telHref } from "@/config/site";
 
 const contactInfo = [
   {
     icon: Mail,
     title: "Chat to sale",
     description: "Email us for scheduling",
-    value: "hello@aquafix.com",
-    href: "mailto:hello@aquafix.com",
+    value: site.email,
+    href: mailtoHref,
   },
   {
     icon: MapPin,
     title: "Visit our office",
     description: "Visit us for scheduling",
-    value: "100 Smart Street VIC 3066 AU",
-    href: "https://www.google.com/maps",
+    value: `${site.addressLine1}, ${site.addressLine2}`,
+    href: mapsUrl,
   },
   {
     icon: Phone,
     title: "Contact us",
     description: "Call us for scheduling",
-    value: "+(1)578-365-379",
-    href: "tel:+1578365379",
+    value: site.phoneDisplay,
+    href: telHref,
   },
 ];
 

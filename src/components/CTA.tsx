@@ -4,6 +4,7 @@ import FadeIn from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { Link } from "react-router-dom";
+import { site, telHref } from "@/config/site";
 
 const FlipButton = ({
   children,
@@ -71,12 +72,12 @@ const CTA = () => {
               </div>
               {/* Text */}
               <p className="text-primary font-semibold text-xl leading-relaxed mb-8">
-                This is Wade Warren, Chief Repair at Aquafix. I am here to answer all your questions.
+                This is {site.contactPerson}, {site.contactPersonTitle} at {site.name}. I am here to answer all your questions.
               </p>
               {/* Button */}
-              <Link to="tel:+1578365379">
-                <FlipButton variant="dark">Call +(1)578-365-379</FlipButton>
-              </Link>
+              <a href={telHref}>
+                <FlipButton variant="dark">Call {site.phoneDisplay}</FlipButton>
+              </a>
             </div>
           </div>
         </FadeIn>

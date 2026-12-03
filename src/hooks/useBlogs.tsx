@@ -1,5 +1,6 @@
 import { supabase } from "@/integrations/supabase/client";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+import { demoBlogs } from "@/data/demoBlogs";
 
 export interface Blog {
   id: string;
@@ -31,7 +32,7 @@ export const usePublishedBlogs = () => {
         .order('created_at', { ascending: false });
       
       if (error) throw error;
-      return data as Blog[];
+      return data.length > 0 ? (data as Blog[]) : demoBlogs;
     },
   });
 };
@@ -49,7 +50,7 @@ export const useBlog = (slug: string) => {
         .maybeSingle();
       
       if (error) throw error;
-      return data as Blog | null;
+      return (data as Blog | null) ?? demoBlogs.find((blog) => blog.slug === slug) ?? null;
     },
     enabled: !!slug,
   });

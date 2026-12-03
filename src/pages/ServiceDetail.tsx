@@ -40,146 +40,146 @@ const servicesData: Record<string, {
 }> = {
   "faucet-leak-repairs": {
     title: "Faucet & Leak Repairs",
-    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit. Vivamus ut vulputesql imperdiet quis ut pellentesque risus commodo tincidunt.",
+    description: "Fast, tidy repairs for dripping taps, leaking pipes and worn fixtures, so small problems never turn into costly water damage.",
     image: faucetRepair,
     aboutTitle: "About this Service",
-    aboutDescription: "At risus viverra adipiscing at in tellus integer feugiat. Nisl pretium fusce id velit ut tortor. Sagittis eu a odio aliquam ata. Pretium aenean pharetra magna ac placeat vestibulum. Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi tristique. Vivamus at augue eget arcu dictum varius duis at.",
+    aboutDescription: "Dripping taps and hidden leaks waste water and can quietly damage cabinets, floors and walls. Our plumbers find the source quickly, repair or replace the faulty part and test the fix before we leave. Homes and businesses get a clean, lasting repair.",
     included: [
-      "Neque sodales ut etiam sit amet nisl purus. Non tellus cras ac auctor, Et id et lobortis tristique. Mi tellus volutpat ac a duis",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum",
-      "Non tellus cras ac auctor. Ut blandit lorem t bibendum aliquam Blanm neque dui. Et id et lobortis tristique."
+      "Inspection of taps, valves, supply lines and visible pipework to locate the exact source of the leak",
+      "Repair or replacement of worn washers, cartridges and faucet fixtures",
+      "Final pressure and leak test with the work area cleaned up afterwards"
     ],
     benefits: [
-      "Neque sodales ut etiam sit amet nisl purus. Non tellus cras ac auctor, Et id et lobortis tristique. Mi tellus volutpat ac a duis",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum",
-      "Non tellus cras ac auctor Ut blandit lorem t bibendum aliquam Blanm neque dui. Et id et lobortis tristique.",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum"
+      "Stops water waste and helps keep your utility bills under control",
+      "Prevents hidden moisture damage to cabinets, floors and walls",
+      "Clear advice on whether to repair or replace a fixture",
+      "Tidy, careful work in your home or business"
     ],
     workSteps: [
-      { number: "01", title: "Booking & Inspection", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "02", title: "Work Planning", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "03", title: "Fix And Install", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "04", title: "Works Completed", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." }
+      { number: "01", title: "Booking & Inspection", description: "We visit, check the taps and pipes, and find where the leak is coming from." },
+      { number: "02", title: "Work Planning", description: "We explain the repair, the parts needed and the cost before starting." },
+      { number: "03", title: "Fix And Install", description: "We repair or replace the faulty faucet, seal or pipe section." },
+      { number: "04", title: "Works Completed", description: "We test for leaks, clean up and confirm everything runs smoothly." }
     ]
   },
   "remodeling-service": {
     title: "Remodelling Service",
-    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit. Vivamus ut vulputesql imperdiet quis ut pellentesque risus commodo tincidunt.",
+    description: "Kitchen and bathroom plumbing for remodels of any size, from moving fixtures to installing new lines, planned around your design.",
     image: bathroomRemodel,
     aboutTitle: "About this Service",
-    aboutDescription: "At risus viverra adipiscing at in tellus integer feugiat. Nisl pretium fusce id velit ut tortor. Sagittis eu a odio aliquam ata. Pretium aenean pharetra magna ac placeat vestibulum. Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi tristique. Vivamus at augue eget arcu dictum varius duis at.\n\nLaureet ut elementum nisi quis eleifend quam adipiscing vitae proin sagittis nisl rhoncus mattis rhoncus urna neque. Magna non augue lectus consequat sit at fringilla bibendum. Elit id sed lobortis tristique. Mi tellus volutpat",
+    aboutDescription: "A remodel needs plumbing that fits the new layout and works reliably for years. We handle fixture relocation, new supply and drain lines and final hookups, and we coordinate with your builder or designer so the project stays on track.\n\nFrom a simple vanity swap to a full kitchen or bathroom renovation, our team makes sure every connection is safe, code compliant and ready for daily use.",
     included: [
-      "Neque sodales ut etiam sit amet nisl purus. Non tellus cras ac auctor, Et id et lobortis tristique. Mi tellus volutpat ac a duis",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum",
-      "Non tellus cras ac auctor. Ut blandit lorem t bibendum aliquam Blanm neque dui. Et id et lobortis tristique."
+      "Planning and layout of new supply and drain lines to suit your design",
+      "Relocation and installation of sinks, toilets, showers and tubs",
+      "Final connections, testing and cleanup once the remodel is complete"
     ],
     benefits: [
-      "Neque sodales ut etiam sit amet nisl purus. Non tellus cras ac auctor, Et id et lobortis tristique. Mi tellus volutpat ac a duis",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum",
-      "Non tellus cras ac auctor Ut blandit lorem t bibendum aliquam Blanm neque dui. Et id et lobortis tristique.",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum"
+      "Plumbing planned around your new layout from the start",
+      "Smooth coordination with builders and designers",
+      "Neat, code compliant installation of every fixture",
+      "A finished remodel you can use with confidence"
     ],
     workSteps: [
-      { number: "01", title: "Booking & Inspection", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "02", title: "Work Planning", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "03", title: "Fix And Install", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "04", title: "Works Completed", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." }
+      { number: "01", title: "Booking & Inspection", description: "We visit your space and review your remodel plans and fixture choices." },
+      { number: "02", title: "Work Planning", description: "We map out new pipe routes and schedule the work around your project." },
+      { number: "03", title: "Fix And Install", description: "We move or install fixtures and connect the new supply and drain lines." },
+      { number: "04", title: "Works Completed", description: "We test every connection, clean up and hand over the finished plumbing." }
     ]
   },
   "sewer-repair-cleaning": {
     title: "Sewer Repair & Cleaning",
-    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit. Vivamus ut vulputesql imperdiet quis ut pellentesque risus commodo tincidunt.",
+    description: "Camera inspections, repairs and thorough cleaning for sewer lines, helping you avoid backups, odors and messy property damage.",
     image: drainCleaning,
     aboutTitle: "About this Service",
-    aboutDescription: "At risus viverra adipiscing at in tellus integer feugiat. Nisl pretium fusce id velit ut tortor. Sagittis eu a odio aliquam ata. Pretium aenean pharetra magna ac placeat vestibulum. Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi tristique. Vivamus at augue eget arcu dictum varius duis at.\n\nLaureet ut elementum nisi quis eleifend quam adipiscing vitae proin sagittis nisl rhoncus mattis rhoncus urna neque. Magna non augue lectus consequat sit at fringilla bibendum. Elit id sed lobortis tristique. Mi tellus volutpat",
+    aboutDescription: "A damaged or blocked sewer line can lead to slow drains, bad odors and serious backups. We inspect the line with a camera, explain what we find and recommend the most practical repair or cleaning method for your property.\n\nWhether it is tree roots, a cracked pipe or built up debris, our crew clears and restores the line so wastewater flows freely again.",
     included: [
-      "Neque sodales ut etiam sit amet nisl purus. Non tellus cras ac auctor, Et id et lobortis tristique. Mi tellus volutpat ac a duis",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum",
-      "Non tellus cras ac auctor. Ut blandit lorem t bibendum aliquam Blanm neque dui. Et id et lobortis tristique."
+      "Camera inspection of the main sewer line to pinpoint blockages and damage",
+      "Hydro jetting or mechanical cleaning to clear roots, grease and debris",
+      "Spot repairs or line replacement when the pipe is damaged"
     ],
     benefits: [
-      "Neque sodales ut etiam sit amet nisl purus. Non tellus cras ac auctor, Et id et lobortis tristique. Mi tellus volutpat ac a duis",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum",
-      "Non tellus cras ac auctor Ut blandit lorem t bibendum aliquam Blanm neque dui. Et id et lobortis tristique.",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum"
+      "See the real condition of your sewer line before any work starts",
+      "Fewer backups, odors and surprise emergencies",
+      "Repairs matched to the actual problem, not guesswork",
+      "Clear explanations and honest recommendations"
     ],
     workSteps: [
-      { number: "01", title: "Booking & Inspection", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "02", title: "Work Planning", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "03", title: "Fix And Install", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "04", title: "Works Completed", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." }
+      { number: "01", title: "Booking & Inspection", description: "We book a visit and send a camera through the line to see what is wrong." },
+      { number: "02", title: "Work Planning", description: "We review the footage with you and choose the right cleaning or repair method." },
+      { number: "03", title: "Fix And Install", description: "We clear the blockage or repair the damaged section of the sewer line." },
+      { number: "04", title: "Works Completed", description: "We confirm the line flows freely, clean up and share our findings." }
     ]
   },
   "drain-cleaning-repairs": {
     title: "Drain Cleaning & Repairs",
-    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit. Vivamus ut vulputesql imperdiet quis ut pellentesque risus commodo tincidunt.",
+    description: "Reliable drain clearing and repair for sinks, showers, tubs and floor drains, keeping water moving and your property protected.",
     image: heroGrid1,
     aboutTitle: "About this Service",
-    aboutDescription: "At risus viverra adipiscing at in tellus integer feugiat. Nisl pretium fusce id velit ut tortor. Sagittis eu a odio aliquam ata. Pretium aenean pharetra magna ac placeat vestibulum. Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi tristique. Vivamus at augue eget arcu dictum varius duis at.\n\nLaureet ut elementum nisi quis eleifend quam adipiscing vitae proin sagittis nisl rhoncus mattis rhoncus urna neque. Magna non augue lectus consequat sit at fringilla bibendum. Elit id sed lobortis tristique. Mi tellus volutpat",
+    aboutDescription: "Slow or clogged drains disrupt daily life and can point to a bigger problem in the line. We clear the blockage, check the pipe for damage and fix the cause so the clog does not keep coming back.\n\nFrom a single stubborn sink to a busy commercial kitchen, we use the right tools to get your drains flowing again.",
     included: [
-      "Neque sodales ut etiam sit amet nisl purus. Non tellus cras ac auctor, Et id et lobortis tristique. Mi tellus volutpat ac a duis",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum",
-      "Non tellus cras ac auctor. Ut blandit lorem t bibendum aliquam Blanm neque dui. Et id et lobortis tristique."
+      "Clearing of clogged sinks, showers, tubs, toilets and floor drains",
+      "Inspection of drain lines to find the cause of repeat clogs",
+      "Repair of damaged or poorly sloped drain pipes"
     ],
     benefits: [
-      "Neque sodales ut etiam sit amet nisl purus. Non tellus cras ac auctor, Et id et lobortis tristique. Mi tellus volutpat ac a duis",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum",
-      "Non tellus cras ac auctor Ut blandit lorem t bibendum aliquam Blanm neque dui. Et id et lobortis tristique.",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum"
+      "Drains that run freely again, without harsh chemicals",
+      "Lasting fixes that address the cause of the clog",
+      "The right equipment for homes and commercial kitchens",
+      "Less risk of overflow and water damage"
     ],
     workSteps: [
-      { number: "01", title: "Booking & Inspection", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "02", title: "Work Planning", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "03", title: "Fix And Install", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "04", title: "Works Completed", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." }
+      { number: "01", title: "Booking & Inspection", description: "We book a visit and inspect the clogged drain and the surrounding pipes." },
+      { number: "02", title: "Work Planning", description: "We choose the right tools and method to clear the blockage safely." },
+      { number: "03", title: "Fix And Install", description: "We clear the drain and repair any damaged or poorly sloped pipe." },
+      { number: "04", title: "Works Completed", description: "We run water to confirm proper flow, then clean up the work area." }
     ]
   },
   "water-line-repair": {
     title: "Water Line Repair",
-    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit. Vivamus ut vulputesql imperdiet quis ut pellentesque risus commodo tincidunt.",
+    description: "Dependable repair and replacement of the water lines that carry clean water to your home or business, with minimal disruption.",
     image: heroGrid2,
     aboutTitle: "About this Service",
-    aboutDescription: "At risus viverra adipiscing at in tellus integer feugiat. Nisl pretium fusce id velit ut tortor. Sagittis eu a odio aliquam ata. Pretium aenean pharetra magna ac placeat vestibulum. Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi tristique. Vivamus at augue eget arcu dictum varius duis at.\n\nLaureet ut elementum nisi quis eleifend quam adipiscing vitae proin sagittis nisl rhoncus mattis rhoncus urna neque. Magna non augue lectus consequat sit at fringilla bibendum. Elit id sed lobortis tristique. Mi tellus volutpat",
+    aboutDescription: "Low pressure, discolored water or an unexpected wet patch in the yard can signal a problem with your main water line. We locate the fault, repair or replace the damaged section and restore steady, clean water to your property.\n\nOur crew works carefully to limit digging and keep your landscaping and daily routine disturbed as little as possible.",
     included: [
-      "Neque sodales ut etiam sit amet nisl purus. Non tellus cras ac auctor, Et id et lobortis tristique. Mi tellus volutpat ac a duis",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum",
-      "Non tellus cras ac auctor. Ut blandit lorem t bibendum aliquam Blanm neque dui. Et id et lobortis tristique."
+      "Locating leaks and breaks in underground and indoor water supply lines",
+      "Repair or replacement of damaged pipe sections and fittings",
+      "Pressure testing and restoring water service once the work is done"
     ],
     benefits: [
-      "Neque sodales ut etiam sit amet nisl purus. Non tellus cras ac auctor, Et id et lobortis tristique. Mi tellus volutpat ac a duis",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum",
-      "Non tellus cras ac auctor Ut blandit lorem t bibendum aliquam Blanm neque dui. Et id et lobortis tristique.",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum"
+      "Steady water pressure and clean water throughout the property",
+      "Early leak repair that protects foundations and landscaping",
+      "Careful work that limits digging and disruption",
+      "Durable materials chosen for long term reliability"
     ],
     workSteps: [
-      { number: "01", title: "Booking & Inspection", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "02", title: "Work Planning", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "03", title: "Fix And Install", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "04", title: "Works Completed", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." }
+      { number: "01", title: "Booking & Inspection", description: "We visit, check pressure and find where the water line is leaking or damaged." },
+      { number: "02", title: "Work Planning", description: "We plan the repair route to limit digging and explain the work and cost." },
+      { number: "03", title: "Fix And Install", description: "We repair or replace the damaged water line and reconnect your supply." },
+      { number: "04", title: "Works Completed", description: "We test pressure, restore water service and tidy up the site." }
     ]
   },
   "gas-line-services": {
     title: "Gas Line Services",
-    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit. Vivamus ut vulputesql imperdiet quis ut pellentesque risus commodo tincidunt.",
+    description: "Safe gas line installation, repair and inspection for appliances, heaters and outdoor equipment, handled with care at every step.",
     image: heroGrid3,
     aboutTitle: "About this Service",
-    aboutDescription: "At risus viverra adipiscing at in tellus integer feugiat. Nisl pretium fusce id velit ut tortor. Sagittis eu a odio aliquam ata. Pretium aenean pharetra magna ac placeat vestibulum. Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi tristique. Vivamus at augue eget arcu dictum varius duis at.\n\nLaureet ut elementum nisi quis eleifend quam adipiscing vitae proin sagittis nisl rhoncus mattis rhoncus urna neque. Magna non augue lectus consequat sit at fringilla bibendum. Elit id sed lobortis tristique. Mi tellus volutpat",
+    aboutDescription: "Gas lines need careful, professional handling. Our licensed plumbers install, repair and test gas piping for stoves, dryers, water heaters and outdoor grills, so your equipment runs safely and efficiently.\n\nWe check every connection for leaks, follow local codes and explain what we did so you can feel confident in your system.",
     included: [
-      "Neque sodales ut etiam sit amet nisl purus. Non tellus cras ac auctor, Et id et lobortis tristique. Mi tellus volutpat ac a duis",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum",
-      "Non tellus cras ac auctor. Ut blandit lorem t bibendum aliquam Blanm neque dui. Et id et lobortis tristique."
+      "Installation of new gas lines for stoves, dryers, heaters and outdoor equipment",
+      "Repair or replacement of worn, damaged or outdated gas piping",
+      "Leak testing and safety checks on every connection"
     ],
     benefits: [
-      "Neque sodales ut etiam sit amet nisl purus. Non tellus cras ac auctor, Et id et lobortis tristique. Mi tellus volutpat ac a duis",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum",
-      "Non tellus cras ac auctor Ut blandit lorem t bibendum aliquam Blanm neque dui. Et id et lobortis tristique.",
-      "Non tellus vulputate lectus consequat sit at fringilla bibendum"
+      "Safe, code compliant gas work from start to finish",
+      "Reliable fuel supply for your appliances and heating",
+      "Thorough leak testing for peace of mind",
+      "Clear guidance on safe use and maintenance"
     ],
     workSteps: [
-      { number: "01", title: "Booking & Inspection", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "02", title: "Work Planning", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "03", title: "Fix And Install", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "04", title: "Works Completed", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." }
+      { number: "01", title: "Booking & Inspection", description: "We visit, inspect your gas piping and appliances and note any concerns." },
+      { number: "02", title: "Work Planning", description: "We plan the safest layout and explain the work and cost before starting." },
+      { number: "03", title: "Fix And Install", description: "We install or repair the gas line and connect your appliances to code." },
+      { number: "04", title: "Works Completed", description: "We leak test every connection, clean up and review safe use with you." }
     ]
   }
 };
@@ -355,7 +355,7 @@ const ServiceDetail = () => {
                     <p className="text-primary font-bold mb-4">Working Process</p>
                     <h3 className="text-4xl md:text-5xl font-bold text-black mb-4">How We Work</h3>
                     <p className="text-muted-foreground max-w-2xl mb-12">
-                      Sagittis cras et auctor neque purus amet. At tellus ura duis convallis. Porta ultrices orci cras sed fells eget. Neque lorem!
+                      From the first call to the final cleanup, we keep every job simple, clear and organized. You always know what is happening and what comes next.
                     </p>
                   </FadeIn>
 
@@ -387,9 +387,9 @@ const ServiceDetail = () => {
                         <p className="text-primary font-bold mb-4">Benefits</p>
                         <h3 className="text-3xl md:text-5xl font-bold text-black mb-6">Service Benefits</h3>
                         <p className="text-muted-foreground font-medium mb-8">
-                          At risus viverra adipiscing at in tellus integer feugiat. Nisl pretium fusce id velit ut
-                          tortor. Sagittis eu a odio aliquam ata semper eget. At tellus ura duis convallis.
-                          Porta ultrices orci cras sed fells eget. Neque lorem!
+                          Our plumbers combine quality parts with careful workmanship, so your repair holds up
+                          and your plumbing stays dependable. Homes and businesses alike get clear advice,
+                          honest recommendations and a tidy finish on every job.
                         </p>
                       </FadeIn>
 

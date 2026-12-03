@@ -6,27 +6,27 @@ import FadeIn from "@/components/FadeIn";
 const testimonials = [{
   name: "Esther Steward",
   location: "San Francisco, CA",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ex urna, pretium id nunc vitae, aliquet dignissim nisi. Nullam.",
+  text: "Our water heater died on a Sunday night. They had a tech at the door within the hour and hot water back before midnight. Fair price, no surprises.",
   avatar: avatar1
 }, {
   name: "Bessie Cooper",
   location: "Chicago, IL",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ex urna, pretium id nunc vitae, aliquet dignissim nisi. Nullam.",
+  text: "Clear quote up front, on time, and they cleaned up after themselves. Our kitchen drain has not given us trouble since.",
   avatar: avatar2
 }, {
   name: "Annette Black",
   location: "Chicago, IL",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ex urna, pretium id nunc vitae, aliquet dignissim nisi. Nullam.",
+  text: "They found a hidden leak behind the bathroom wall that two other companies missed. Saved us from serious water damage.",
   avatar: avatar3
 }, {
   name: "Marvin Howard",
   location: "Chicago, IL",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ex urna, pretium id nunc vitae, aliquet dignissim nisi. Nullam.",
+  text: "Friendly, professional and quick. The online quote matched the final bill exactly. We will use them for every job from now on.",
   avatar: avatar1
 }, {
   name: "Marvin McKinney",
   location: "San Francisco, CA",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ex urna, pretium id nunc vitae, aliquet dignissim nisi. Nullam.",
+  text: "We hired them for a full bathroom remodel. Great communication from start to finish and the work looks fantastic.",
   avatar: avatar2
 }];
 

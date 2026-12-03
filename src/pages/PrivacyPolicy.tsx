@@ -2,6 +2,7 @@ import FadeIn from "@/components/FadeIn";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import { Link } from "react-router-dom";
+import { mailtoHref, site, telHref } from "@/config/site";
 
 const PrivacyPolicy = () => {
   return (
@@ -32,34 +33,34 @@ const PrivacyPolicy = () => {
         <div className="container mx-auto max-w-4xl">
           <FadeIn>
             <div className="space-y-12">
-              {/* What Information We are Taking */}
+              {/* What Information We Collect */}
               <div>
                 <h2 className="text-4xl font-bold text-black mb-4">
-                  What Information We are Taking
+                  What Information We Collect
                 </h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    Lorem ipsum dolor sit amet consectetur. Lorem et purus enim velit sed vel laoreet enim non. Eros ultrices ut risus quisque curabitur aliquet eget nascetur tincidunt. Iaculis curabitur tempor maecenas sit. Cras eu enim leo sit eu quis quis ullamcorper. Bibendum quam consectetur et suspendisse duis aliquam cras. Aliquet in malesuada quis augue turpis fringilla iaculis quam pretium. Nulla id non eu non vel donec. Scelerisque tellus praesent suspendisse egestas at scelerisque. Leo at semper gravida sit leo odio.
+                    When you contact us, request a quote or book a service, we collect the details you give us: your name, phone number, email address, service address and a description of the work you need.
                   </p>
                   <p>
-                    Nibh hac dolor odio in curabitur. Cursus ornare id elit cras dolor. Tincidunt sed quisque sed enim nulla metus. Dui porttitor scelerisque ullamcorper id praesent semper platea nisi. Id ullamcorper vehicula velit egestas id. Tristique arcu facilisi ipsum arcu fermentum tellus. Facilisi augue orci dolor id sit. Aliquam auctor interdum turpis sit ut viverra id nullam. Lobortis mauris neque elit massa a. Nibh pharetra bibendum fermentum consectetur pharetra volutpat eu amet.
+                    We also collect basic technical data such as your browser type and pages visited, to keep the site secure and working well.
                   </p>
                 </div>
               </div>
 
-              {/* How We Use Your Informations */}
+              {/* How We Use Your Information */}
               <div>
                 <h2 className="text-4xl font-bold text-black mb-4">
-                  How We Use Your Informations
+                  How We Use Your Information
                 </h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    Lorem ipsum dolor sit amet consectetur. Lorem et purus enim velit sed vel laoreet enim non. Eros ultrices ut risus quisque curabitur aliquet eget nascetur tincidunt. Iaculis curabitur tempor maecenas sit. Cras eu enim leo sit eu quis quis ullamcorper. Bibendum quam consectetur et suspendisse duis aliquam cras. Aliquet in malesuada quis augue turpis fringilla iaculis quam pretium. Nulla id non eu non vel donec. Scelerisque tellus praesent suspendisse egestas at scelerisque. Leo at semper gravida sit leo odio.
+                    We use your information to respond to your request, schedule and carry out work, send quotes and invoices, and follow up on service. We never sell your personal information.
                   </p>
                   <ul className="list-disc list-inside space-y-1 pl-2">
-                    <li>Some legal item</li>
-                    <li>Some another legal item</li>
-                    <li>Last legal item</li>
+                    <li>To provide and improve our plumbing services</li>
+                    <li>To contact you about your booking or quote</li>
+                    <li>To meet legal and accounting requirements</li>
                   </ul>
                 </div>
               </div>
@@ -71,10 +72,10 @@ const PrivacyPolicy = () => {
                 </h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    Lorem ipsum dolor sit amet consectetur. Lorem et purus enim velit sed vel laoreet enim non. Eros ultrices ut risus quisque curabitur aliquet eget nascetur tincidunt. Iaculis curabitur tempor maecenas sit. Cras eu enim leo sit eu quis quis ullamcorper. Bibendum quam consectetur et suspendisse duis aliquam cras. Aliquet in malesuada quis augue turpis fringilla iaculis quam pretium. Nulla id non eu non vel donec. Scelerisque tellus praesent suspendisse egestas at scelerisque. Leo at semper gravida sit leo odio.
+                    We use only the cookies needed to run this site, such as keeping you signed in. We do not use advertising cookies.
                   </p>
                   <p>
-                    Nibh hac dolor odio in curabitur. Cursus ornare id elit cras dolor. Tincidunt sed quisque sed enim nulla metus. Dui porttitor scelerisque ullamcorper id praesent semper platea nisi. Id ullamcorper vehicula velit egestas id. Tristique arcu facilisi ipsum arcu fermentum tellus. Facilisi augue orci dolor id sit. Aliquam auctor interdum turpis sit ut viverra id nullam. Lobortis mauris neque elit massa a. Nibh pharetra bibendum fermentum consectetur pharetra volutpat eu amet.
+                    If we add analytics in future, we will update this policy and only use tools that respect your privacy settings.
                   </p>
                 </div>
               </div>
@@ -86,7 +87,7 @@ const PrivacyPolicy = () => {
                 </h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    Lorem ipsum dolor sit amet consectetur. Lorem et purus enim velit sed vel laoreet enim non. Eros ultrices ut risus quisque curabitur aliquet eget nascetur tincidunt. Iaculis curabitur tempor maecenas sit. Cras eu enim leo sit eu quis quis ullamcorper. Bibendum quam consectetur et suspendisse duis aliquam cras. Aliquet in malesuada quis augue turpis fringilla iaculis quam pretium. Nulla id non eu non vel donec. Scelerisque tellus praesent suspendisse egestas at scelerisque. Leo at semper gravida sit leo odio.
+                    You may ask us at any time to see, correct or delete the personal information we hold about you. We will respond within 30 days.
                   </p>
                 </div>
               </div>
@@ -98,7 +99,7 @@ const PrivacyPolicy = () => {
                 </h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    Bring to the table win-win survival strategies to ensure proactive domination. At the end of the day, going forward, a new normal that has evolved from generation X is on the runway heading towards a streamlined cloud solution. User generated content in real-time will have multiple touchpoints for offshoring interoperable internal or "organic" sources.
+                    Questions about this policy or your data? Email us at <a href={mailtoHref} className="text-primary underline">{site.email}</a> or call <a href={telHref} className="text-primary underline">{site.phoneDisplay}</a>.
                   </p>
                 </div>
               </div>

@@ -24,14 +24,14 @@ const FlipButton = ({
 const Services = () => {
   return <section id="services" className="py-20 lg:py-32 bg-[#ebebeb]">
     <div className="container-custom section-padding">
-      <div className="grid lg:grid-cols-2 gap-16 items-start relative">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start relative">
         {/* Left Column - Sticky */}
         <div className="lg:sticky lg:top-32">
           <FadeIn>
             <p className="text-primary font-bold mb-4">Our Services</p>
           </FadeIn>
           <FadeIn delay={100}>
-            <h2 className="text-black mb-6 text-6xl">
+            <h2 className="text-black mb-6 text-4xl md:text-5xl lg:text-6xl">
               <span className="relative inline-block">
                 <span className="relative z-10">Ensuring Reliable</span>
               </span>

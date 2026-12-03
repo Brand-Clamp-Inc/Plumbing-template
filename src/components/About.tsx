@@ -4,6 +4,7 @@ import FadeIn from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
 import { CheckCircle, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
+import { site, telHref } from "@/config/site";
 
 const FlipButton = ({
   children
@@ -37,11 +38,11 @@ const About = () => {
         <FadeIn>
           <div className="relative">
             <div className="rounded-3xl overflow-hidden">
-              <img src={plumberTeam} alt="Aquafix professional team" className="w-full h-auto object-cover" />
+              <img src={plumberTeam} alt={`${site.name} professional team`} className="w-full h-auto object-cover" />
             </div>
             {/* Experience Badge */}
             <div className="absolute -bottom-12 w-[240px] h-[240px] -right-12 overflow-hidden rounded-xl text-white">
-              <img src={plumberTeam1} alt="Aquafix professional team" className="h-full object-cover " />
+              <img src={plumberTeam1} alt={`${site.name} professional team`} className="h-full object-cover " />
             </div>
           </div>
         </FadeIn>
@@ -78,11 +79,11 @@ const About = () => {
               </div>
             </FadeIn>)}
           </div>
-          <Link to="tel:+1578365379">
+          <a href={telHref}>
             <FadeIn delay={600}>
-              <FlipButton>Call +(1)578-365-379</FlipButton>
+              <FlipButton>Call {site.phoneDisplay}</FlipButton>
             </FadeIn>
-          </Link>
+          </a>
         </div>
       </div>
     </div>

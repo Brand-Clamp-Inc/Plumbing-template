@@ -6,14 +6,8 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import { useBlog, usePublishedBlogs } from "@/hooks/useBlogs";
 import DOMPurify from "dompurify";
-import { Facebook, Linkedin, Twitter } from "lucide-react";
+import { getShareLinks } from "@/lib/share";
 import { Link, useParams } from "react-router-dom";
-
-const socialLinks = [
-  { icon: Facebook, href: "#" },
-  { icon: Twitter, href: "#" },
-  { icon: Linkedin, href: "#" },
-];
 
 const BlogDetail = () => {
   const { slug } = useParams();
@@ -146,10 +140,13 @@ const BlogDetail = () => {
               <div className="flex items-center justify-between py-6 px-4 rounded-lg bg-[#F4F4F7]">
                 <span className="text-muted-foreground text-sm">Share the article</span>
                 <div className="flex gap-3">
-                  {socialLinks.map((social, index) => (
+                  {getShareLinks(window.location.href).map((social) => (
                     <a
-                      key={index}
+                      key={social.label}
                       href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Share on ${social.label}`}
                       className="w-10 h-10 rounded-full group bg-muted flex items-center justify-center text-muted-foreground hover:bg-accent hover:text-white transition-colors"
                     >
                       <social.icon className="h-4 w-4 text-white group-hover:text-black" />

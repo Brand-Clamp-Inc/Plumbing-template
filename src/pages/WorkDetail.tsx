@@ -2,7 +2,8 @@ import CTA from "@/components/CTA";
 import FadeIn from "@/components/FadeIn";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import { Check, CheckCircle2, Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
+import { Check, CheckCircle2 } from "lucide-react";
+import { getShareLinks } from "@/lib/share";
 import { Link, useParams } from "react-router-dom";
 
 // Import images
@@ -19,6 +20,7 @@ import problem1 from "@/assets/problem-1.png";
 import problem2 from "@/assets/problem-11.png";
 import solution1 from "@/assets/solution-1.png";
 import solution2 from "@/assets/solution-11.png";
+import { site } from "@/config/site";
 
 const worksData: Record<string, {
   image: string;
@@ -41,11 +43,11 @@ const worksData: Record<string, {
     title: "Bathroom Repair",
     description: "Complete bathroom renovation including new fixtures, modern plumbing installation, and water-efficient upgrades. Transformed an outdated space into a contemporary oasis.",
     detailTitle: "Revitalized Bathroom with Expert Repairs",
-    detailDescription: "At mas viverra adipiscing at in tellus integer feugiat. Nibh praesent fusce id velit ut tortor. Sagittis id in a codnegue qoura semper eget. At lectus eros duis convallis. Proin odio semper et velit felis eget. Naque blandit!",
+    detailDescription: "A dated bathroom with leaking fixtures and weak water pressure needed a full repair. We replaced worn pipes, fitted new taps and a shower, and sealed every joint. The result is a clean, reliable bathroom.",
     overview: [
-      "Neque sodales ut etiam sit amet poroz. Non telus orci ac auctor. Et id at lobortis tristique. At helta egestas sit a dus",
-      "Non tellus erqu es libis consequat id id feugiat taborisam",
-      "Non tellus orci ac auctor Ut blandit bibendum adipiscing liberra nequs dis. Et id at lobortis tristique a.",
+      "Old supply pipes and valves replaced to stop leaks and restore steady water pressure throughout the room.",
+      "New basin, toilet and shower fixtures installed and connected",
+      "Waste lines cleared and resealed, then the whole system tested for leaks before handover.",
     ],
     client: "Insight Studio",
     budget: "$300.00",
@@ -53,10 +55,10 @@ const worksData: Record<string, {
     location: "3891 Ranchview, California 62639",
     date: "February 20, 2026",
     workSteps: [
-      { number: "01", title: "Booking & Inspection", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "02", title: "Work Planning", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "03", title: "Fix And Install", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "04", title: "Works Completed", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." }
+      { number: "01", title: "Booking & Inspection", description: "We book a visit and inspect the pipes, fixtures and water flow to find the cause." },
+      { number: "02", title: "Work Planning", description: "We agree the scope and materials, then plan the work to keep disruption low." },
+      { number: "03", title: "Fix And Install", description: "Our plumbers repair or replace the parts and fit new fixtures to a high standard." },
+      { number: "04", title: "Works Completed", description: "We test for leaks and pressure, tidy up and walk you through the finished job." }
     ],
     problems: ["Exceeding customer expectations with exceptional service and personalized care.", "Upholding honesty and transparency in all our interactions and business practices.", "Continuously adopting new technologies and methods to improve our services."],
     solutions: ["Implemented cutting-edge plumbing solutions to enhance efficiency and reliability.", "Provided comprehensive maintenance plans to ensure long-term performance.", "Utilized eco-friendly materials and practices to promote sustainability."]
@@ -78,10 +80,10 @@ const worksData: Record<string, {
     location: "1542 Oak Street, California 94102",
     date: "January 15, 2026",
     workSteps: [
-      { number: "01", title: "Booking & Inspection", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "02", title: "Work Planning", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "03", title: "Fix And Install", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "04", title: "Works Completed", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." }
+      { number: "01", title: "Booking & Inspection", description: "We book a visit and inspect the pipes, fixtures and water flow to find the cause." },
+      { number: "02", title: "Work Planning", description: "We agree the scope and materials, then plan the work to keep disruption low." },
+      { number: "03", title: "Fix And Install", description: "Our plumbers repair or replace the parts and fit new fixtures to a high standard." },
+      { number: "04", title: "Works Completed", description: "We test for leaks and pressure, tidy up and walk you through the finished job." }
     ],
     problems: ["Exceeding customer expectations with exceptional service and personalized care.", "Upholding honesty and transparency in all our interactions and business practices.", "Continuously adopting new technologies and methods to improve our services."],
     solutions: ["Implemented cutting-edge plumbing solutions to enhance efficiency and reliability.", "Provided comprehensive maintenance plans to ensure long-term performance.", "Utilized eco-friendly materials and practices to promote sustainability."]
@@ -103,10 +105,10 @@ const worksData: Record<string, {
     location: "789 Maple Avenue, California 90001",
     date: "December 10, 2025",
     workSteps: [
-      { number: "01", title: "Booking & Inspection", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "02", title: "Work Planning", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "03", title: "Fix And Install", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "04", title: "Works Completed", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." }
+      { number: "01", title: "Booking & Inspection", description: "We book a visit and inspect the pipes, fixtures and water flow to find the cause." },
+      { number: "02", title: "Work Planning", description: "We agree the scope and materials, then plan the work to keep disruption low." },
+      { number: "03", title: "Fix And Install", description: "Our plumbers repair or replace the parts and fit new fixtures to a high standard." },
+      { number: "04", title: "Works Completed", description: "We test for leaks and pressure, tidy up and walk you through the finished job." }
     ],
     problems: ["Exceeding customer expectations with exceptional service and personalized care.", "Upholding honesty and transparency in all our interactions and business practices.", "Continuously adopting new technologies and methods to improve our services."],
     solutions: ["Implemented cutting-edge plumbing solutions to enhance efficiency and reliability.", "Provided comprehensive maintenance plans to ensure long-term performance.", "Utilized eco-friendly materials and practices to promote sustainability."]
@@ -128,10 +130,10 @@ const worksData: Record<string, {
     location: "2468 Pine Road, California 95814",
     date: "November 28, 2025",
     workSteps: [
-      { number: "01", title: "Booking & Inspection", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "02", title: "Work Planning", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "03", title: "Fix And Install", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "04", title: "Works Completed", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." }
+      { number: "01", title: "Booking & Inspection", description: "We book a visit and inspect the pipes, fixtures and water flow to find the cause." },
+      { number: "02", title: "Work Planning", description: "We agree the scope and materials, then plan the work to keep disruption low." },
+      { number: "03", title: "Fix And Install", description: "Our plumbers repair or replace the parts and fit new fixtures to a high standard." },
+      { number: "04", title: "Works Completed", description: "We test for leaks and pressure, tidy up and walk you through the finished job." }
     ],
     problems: ["Exceeding customer expectations with exceptional service and personalized care.", "Upholding honesty and transparency in all our interactions and business practices.", "Continuously adopting new technologies and methods to improve our services."],
     solutions: ["Implemented cutting-edge plumbing solutions to enhance efficiency and reliability.", "Provided comprehensive maintenance plans to ensure long-term performance.", "Utilized eco-friendly materials and practices to promote sustainability."]
@@ -153,10 +155,10 @@ const worksData: Record<string, {
     location: "555 Restaurant Row, California 92101",
     date: "October 5, 2025",
     workSteps: [
-      { number: "01", title: "Booking & Inspection", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "02", title: "Work Planning", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "03", title: "Fix And Install", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "04", title: "Works Completed", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." }
+      { number: "01", title: "Booking & Inspection", description: "We book a visit and inspect the pipes, fixtures and water flow to find the cause." },
+      { number: "02", title: "Work Planning", description: "We agree the scope and materials, then plan the work to keep disruption low." },
+      { number: "03", title: "Fix And Install", description: "Our plumbers repair or replace the parts and fit new fixtures to a high standard." },
+      { number: "04", title: "Works Completed", description: "We test for leaks and pressure, tidy up and walk you through the finished job." }
     ],
     problems: ["Exceeding customer expectations with exceptional service and personalized care.", "Upholding honesty and transparency in all our interactions and business practices.", "Continuously adopting new technologies and methods to improve our services."],
     solutions: ["Implemented cutting-edge plumbing solutions to enhance efficiency and reliability.", "Provided comprehensive maintenance plans to ensure long-term performance.", "Utilized eco-friendly materials and practices to promote sustainability."]
@@ -178,15 +180,16 @@ const worksData: Record<string, {
     location: "123 Elm Street, California 94601",
     date: "September 18, 2025",
     workSteps: [
-      { number: "01", title: "Booking & Inspection", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "02", title: "Work Planning", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "03", title: "Fix And Install", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." },
-      { number: "04", title: "Works Completed", description: "Amet cras vulputate in mi elit dapibus. Et odio facilisi posuere eros sem facilisi eget et enim." }
+      { number: "01", title: "Booking & Inspection", description: "We book a visit and inspect the pipes, fixtures and water flow to find the cause." },
+      { number: "02", title: "Work Planning", description: "We agree the scope and materials, then plan the work to keep disruption low." },
+      { number: "03", title: "Fix And Install", description: "Our plumbers repair or replace the parts and fit new fixtures to a high standard." },
+      { number: "04", title: "Works Completed", description: "We test for leaks and pressure, tidy up and walk you through the finished job." }
     ],
     problems: ["Exceeding customer expectations with exceptional service and personalized care.", "Upholding honesty and transparency in all our interactions and business practices.", "Continuously adopting new technologies and methods to improve our services."],
     solutions: ["Implemented cutting-edge plumbing solutions to enhance efficiency and reliability.", "Provided comprehensive maintenance plans to ensure long-term performance.", "Utilized eco-friendly materials and practices to promote sustainability."]
   },
 };
+
 
 const WorkDetail = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -206,6 +209,8 @@ const WorkDetail = () => {
       </div>
     );
   }
+
+  const shareLinks = getShareLinks(window.location.href);
 
   return (
     <div className="min-h-screen">
@@ -251,9 +256,9 @@ const WorkDetail = () => {
       {/* Work Details Section */}
       <section className="bg-card">
         <div className="container-custom pt-20 section-padding">
-          <div className="grid lg:grid-cols-3 gap-0">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-0">
             {/* Left Content */}
-            <div className="lg:col-span-2 max-w-[640px]">
+            <div className="lg:col-span-2 max-w-[640px] min-w-0">
               <FadeIn>
                 <span className="text-primary font-bold uppercase tracking-wider">
                   Work Details
@@ -269,8 +274,8 @@ const WorkDetail = () => {
               <FadeIn delay={100}>
                 <h3 className="text-2xl font-bold text-black mb-4">Overview</h3>
                 <p className="text-muted-foreground font-medium mb-6">
-                  Amet erat consetetur in sit id volutpat. Sit quidtincm porsenris sem faibua
-                  eget et sem. Ut blandit librero tabendum adipiscing liberra neque dis.
+                  Every job starts with a careful look at the existing pipework. We explain what we find, agree the
+                  work with you, and complete it neatly with quality parts and a final leak check.
                 </p>
               </FadeIn>
 
@@ -289,7 +294,7 @@ const WorkDetail = () => {
             </div>
 
             {/* Right Sidebar */}
-            <div className="lg:col-span-1 min-w-[460px] -translate-x-[55px]">
+            <div className="lg:col-span-1 min-w-0 lg:min-w-[460px] lg:-translate-x-[55px]">
               <FadeIn delay={300}>
                 <div className="bg-[#f4f4f7] rounded-2xl p-8 shadow-sm">
                   <div className="space-y-4">
@@ -321,18 +326,11 @@ const WorkDetail = () => {
                     <div>
                       <span className="text-black text-2xl font-bold block mb-3">Share On</span>
                       <div className="flex gap-3">
-                        <a href="#" className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white hover:bg-secondary/90 transition-colors">
-                          <Facebook className="w-4 h-4" />
-                        </a>
-                        <a href="#" className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white hover:bg-secondary/90 transition-colors">
-                          <Twitter className="w-4 h-4" />
-                        </a>
-                        <a href="#" className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white hover:bg-secondary/90 transition-colors">
-                          <Linkedin className="w-4 h-4" />
-                        </a>
-                        <a href="#" className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white hover:bg-secondary/90 transition-colors">
-                          <Instagram className="w-4 h-4" />
-                        </a>
+                        {shareLinks.map(({ icon: Icon, label, href }) => (
+                          <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={`Share on ${label}`} className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white hover:bg-secondary/90 transition-colors">
+                            <Icon className="w-4 h-4" />
+                          </a>
+                        ))}
                       </div>
                     </div>
                   </div>
@@ -395,7 +393,7 @@ const WorkDetail = () => {
               <p className="text-primary font-bold mb-4">Working Process</p>
               <h3 className="text-4xl md:text-5xl font-bold text-secondary mb-4">Process We Follow</h3>
               <p className="text-muted-foreground max-w-2xl mb-12">
-                Sagittis orci a scelerisque purus semper eget. At lectus urna duis convallis. Porta nibh venenatis cras sed felis eget. Neque laoreet
+                Our plumbers follow the same clear steps on every job, from the first visit to the final test.
               </p>
             </FadeIn>
 
@@ -422,7 +420,7 @@ const WorkDetail = () => {
         <div className="container-custom section-padding">
           <div className="flex justify-center flex-col items-center w-full mb-20">
             <h2 className="text-black font-bold mb-4">Problem & Solution</h2>
-            <p className="text-muted-foreground font-medium text-center max-w-2xl">At risus viverra adipiscing at in tellus integer feugiat. Nisl pretium fusce id velit ut tortor. Sagittis orci a scelerisque purus semper eget. At lectus urna duis convallis.</p>
+            <p className="text-muted-foreground font-medium text-center max-w-2xl">Every project begins with an honest look at the problem. We explain the options, fix it properly, and test the work before we leave.</p>
           </div>
 
           <div className="space-y-24">
@@ -433,7 +431,7 @@ const WorkDetail = () => {
                 <div>
                   <h3 className="text-black font-bold mb-4">Problem</h3>
                   <p className="text-muted-foreground mb-8 font-semibold text-justify leading-relaxed">
-                    Amet orci euismod in mi elit aliquam. Sit sollicitudin posuere arcu sem facilisis eget sit enim. Ut blandit laoreet bibendum adipiscing libero neque dui. Nisl pretium fusce id velit ut tortor. Sagittis orci a scelerisque purus semper eget.
+                    Customers often come to us with worn pipes, slow drains or leaks that keep coming back. Left alone, these problems cause water damage, higher bills and costly repairs later on.
                   </p>
                   <ul className="space-y-4">
                     {work.problems.map((problem, index) => <li key={index} className="flex items-start gap-3">
@@ -446,11 +444,11 @@ const WorkDetail = () => {
                 <FadeIn className="h-[90%]">
                   <div className="relative h-full">
                     <div className="rounded-3xl h-full overflow-hidden">
-                      <img src={problem1} alt="Aquafix professional team" className="h-full object-cover" />
+                      <img src={problem1} alt={`${site.name} professional team`} className="h-full object-cover" />
                     </div>
                     {/* Experience Badge */}
                     <div className="absolute -bottom-12 w-[240px] h-[240px] -left-12 border-8 border-white overflow-hidden rounded-xl text-white">
-                      <img src={problem2} alt="Aquafix professional team" className="h-full object-cover " />
+                      <img src={problem2} alt={`${site.name} professional team`} className="h-full object-cover " />
                     </div>
                   </div>
                 </FadeIn>
@@ -463,18 +461,18 @@ const WorkDetail = () => {
                 <FadeIn>
                   <div className="relative">
                     <div className="rounded-3xl overflow-hidden">
-                      <img src={solution1} alt="Aquafix professional team" className="w-full h-auto object-cover" />
+                      <img src={solution1} alt={`${site.name} professional team`} className="w-full h-auto object-cover" />
                     </div>
                     {/* Experience Badge */}
                     <div className="absolute -bottom-12 w-[240px] h-[240px] -right-12 border-8 border-white overflow-hidden rounded-xl text-white">
-                      <img src={solution2} alt="Aquafix professional team" className="h-full object-cover " />
+                      <img src={solution2} alt={`${site.name} professional team`} className="h-full object-cover " />
                     </div>
                   </div>
                 </FadeIn>
                 <div>
                   <h3 className="text-black font-bold mb-4">Solutions</h3>
                   <p className="text-muted-foreground mb-8 font-semibold text-justify leading-relaxed">
-                    Amet orci euismod in mi elit aliquam. Sit sollicitudin posuere arcu sem facilisis eget sit enim. Ut blandit laoreet bibendum adipiscing libero neque dui. Nisl pretium fusce id velit ut tortor. Sagittis orci a scelerisque purus semper eget.
+                    We fixed the cause rather than the symptom. Our plumbers replaced faulty parts, cleared blockages, and tested every connection so the system now runs smoothly and reliably.
                   </p>
                   <ul className="space-y-4">
                     {work.solutions.map((solution, index) => <li key={index} className="flex items-start gap-3">

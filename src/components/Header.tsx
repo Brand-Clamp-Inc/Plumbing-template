@@ -6,6 +6,7 @@ import { ChevronDown, LayoutDashboard, LogOut, Menu, Phone, User, X } from "luci
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { HoverCard, HoverCardContent, HoverCardTrigger } from "./ui/hover-card";
+import { site, telHref } from "@/config/site";
 const navLinks = [{
   name: "Home",
   href: "/",
@@ -76,16 +77,18 @@ const pagesDropdownLinks = [{
     name: "Privacy Policy",
     href: "/privacy-policy"
   }, {
-    name: "404 Error",
-    href: "/404"
-  }, {
-    name: "Dashboard",
-    href: "/dashboard"
-  }, {
     name: "Quote",
     href: "/quote"
   }]
 }];
+// The "Pages" dropdown only exists on desktop; on mobile list the extra pages directly.
+const mobileNavLinks = [
+  ...navLinks.filter(link => !link.hasDropdown),
+  { name: "Pricing", href: "/pricing", isRoute: true, hasDropdown: false },
+  { name: "Get a Quote", href: "/quote", isRoute: true, hasDropdown: false },
+  { name: "Career", href: "/career", isRoute: true, hasDropdown: false },
+  { name: "Contact Us", href: "/contact", isRoute: true, hasDropdown: false },
+];
 const FlipLink = ({
   children,
   hasDropdown,
@@ -201,13 +204,13 @@ const Header = ({
         </nav>
         <div className="hidden lg:flex gap-3">
           {/* CTA Button & Cart */}
-          <Link to="tel:+111222333444" className="hidden lg:flex">
+          <a href={telHref} className="hidden lg:flex">
             <FlipButton isDark={isDark}>
               <Phone className="h-4 w-4" />
-              Call +(111)222-333-444</FlipButton>
-          </Link>
+              Call {site.phoneDisplay}</FlipButton>
+          </a>
           <div className="hidden grow items-center justify-end gap-6 lg:flex">
-            {!user ? (
+            {!site.showAccountLinks ? null : !user ? (
               <FlipButton
                 isDark={isDark}
                 props={{
@@ -331,7 +334,7 @@ const Header = ({
       </div>
 
       {/* Pages Dropdown */}
-      <div className={`absolute left-1/2 -translate-x-1/2 top-full mt-2 rounded-lg shadow-xl transition-all duration-300 ease-in-out overflow-hidden ${isPagesDropdownOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'} ${isDark ? "bg-white" : "bg-primary"}`} style={{
+      <div className={`hidden lg:block absolute left-1/2 -translate-x-1/2 top-full mt-2 rounded-lg shadow-xl transition-all duration-300 ease-in-out overflow-hidden ${isPagesDropdownOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'} ${isDark ? "bg-white" : "bg-primary"}`} style={{
         width: '600px'
       }}>
         <div className="p-8 rounded-none">
@@ -348,16 +351,18 @@ const Header = ({
       {/* Mobile Navigation */}
       {isOpen && <div className="lg:hidden py-4 border-t border-white/10">
         <nav className="flex flex-col gap-4">
-          {navLinks.map(link => link.isRoute ? <Link key={link.name} to={link.href} className={`flex items-center gap-1 ${isDark ? 'text-white' : 'text-[#595B67]/80'} hover:text-[#595B67] transition-colors duration-300 text-sm font-medium py-2`}>
+          {mobileNavLinks.map(link => link.isRoute ? <Link key={link.name} to={link.href} className={`flex items-center gap-1 ${isDark ? 'text-white' : 'text-[#595B67]/80'} hover:text-[#595B67] transition-colors duration-300 text-sm font-medium py-2`}>
             {link.name}
             {link.hasDropdown && <ChevronDown className="h-4 w-4" />}
           </Link> : <a key={link.name} href={link.href} className={`flex items-center gap-1 ${isDark ? 'text-white' : 'text-[#595B67]/80'} hover:text-[#595B67] transition-colors duration-300 text-sm font-medium py-2`}>
             {link.name}
             {link.hasDropdown && <ChevronDown className="h-4 w-4" />}
           </a>)}
-          <Button variant="hero" size="default" className="mt-4">
-            <Phone className="h-4 w-4 mr-2" />
-            Call +(1)578-365-379
+          <Button variant="hero" size="default" className="mt-4" asChild>
+            <a href={telHref}>
+              <Phone className="h-4 w-4 mr-2" />
+              Call {site.phoneDisplay}
+            </a>
           </Button>
         </nav>
       </div>}

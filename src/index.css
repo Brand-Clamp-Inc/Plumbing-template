@@ -279,3 +279,10 @@
   color: #9ca3af;
   font-style: normal;
 }
+
+/* Decorative images bleed past the edge on purpose; clip them so phones get
+   no sideways scroll. `clip` (unlike `hidden`) keeps position: sticky working. */
+html,
+body {
+  overflow-x: clip;
+}

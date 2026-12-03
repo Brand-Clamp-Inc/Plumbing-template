@@ -2,6 +2,7 @@ import plumberTeam from "@/assets/hero-2.png";
 import CounterAnimation from "@/components/CounterAnimation";
 import FadeIn from "@/components/FadeIn";
 import { Link } from "react-router-dom";
+import { site } from "@/config/site";
 
 const stats = [{
   number: 18,
@@ -44,7 +45,7 @@ const Experience = () => {
       {/* Top Text */}
       <div className="text-center max-w-5xl mx-auto mb-16">
         <FadeIn>
-          <p className="text-primary font-bold  mb-4">Welcome to Aquafix</p>
+          <p className="text-primary font-bold  mb-4">Welcome to {site.name}</p>
         </FadeIn>
         <FadeIn delay={100}>
           <h2 className="text-black font-bold text-5xl">
@@ -59,7 +60,7 @@ const Experience = () => {
         <FadeIn delay={200}>
           <div className="relative">
             <div className="rounded-3xl overflow-hidden max-h-[500px]">
-              <img src={plumberTeam} alt="Aquafix plumber with customer" className="w-full h-auto object-cover" />
+              <img src={plumberTeam} alt={`${site.name} plumber with customer`} className="w-full h-auto object-cover" />
             </div>
           </div>
         </FadeIn>
