@@ -21,7 +21,7 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { toast } from "sonner";
 import type { QuoteData } from "./QuoteCalculator";
-import { mailtoHref, mapsUrl, site, telHref } from "@/config/site";
+import { mailtoHref, mapsUrl, phoneFull, site, telHref } from "@/config/site";
 import LazyImage from "@/components/LazyImage";
 
 const contactInfo = [
@@ -43,7 +43,7 @@ const contactInfo = [
     icon: Phone,
     title: "Contact us",
     description: "Call us for scheduling",
-    value: site.phoneDisplay,
+    value: phoneFull,
     href: telHref,
   },
 ];

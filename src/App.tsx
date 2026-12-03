@@ -3,6 +3,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
+import BuiltByBadge from "./components/BuiltByBadge";
 import ScrollToTop from "./components/ScrollToTop";
 import About from "./pages/About";
 import Auth from "./pages/Auth";
@@ -88,6 +89,7 @@ const App = () => (
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
+        <BuiltByBadge />
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>
