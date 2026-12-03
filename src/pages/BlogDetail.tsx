@@ -1,5 +1,5 @@
-import heroGrid2 from "@/assets/hero-grid-2.jpg";
-import plumberTeam from "@/assets/plumber-team.jpg";
+import heroGrid2 from "@/assets/hero-grid-2.webp";
+import plumberTeam from "@/assets/plumber-team.webp";
 import CTA from "@/components/CTA";
 import FadeIn from "@/components/FadeIn";
 import Footer from "@/components/Footer";

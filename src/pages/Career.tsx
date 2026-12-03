@@ -1,4 +1,4 @@
-import heroPlumber from "@/assets/hero-plumber.jpg";
+import heroPlumber from "@/assets/hero-plumber.webp";
 import FadeIn from "@/components/FadeIn";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";

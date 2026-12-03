@@ -5,12 +5,12 @@ import Header from "@/components/Header";
 import { Link } from "react-router-dom";
 
 // Import existing images for works
-import work1 from "@/assets/work-1.png";
-import work2 from "@/assets/work-2.png";
-import work3 from "@/assets/work-3.png";
-import work4 from "@/assets/work-4.png";
-import work5 from "@/assets/work-5.png";
-import work6 from "@/assets/work-6.png";
+import work1 from "@/assets/work-1.webp";
+import work2 from "@/assets/work-2.webp";
+import work3 from "@/assets/work-3.webp";
+import work4 from "@/assets/work-4.webp";
+import work5 from "@/assets/work-5.webp";
+import work6 from "@/assets/work-6.webp";
 import LazyImage from "@/components/LazyImage";
 
 const works = [

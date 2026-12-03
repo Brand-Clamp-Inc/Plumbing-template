@@ -1,9 +1,9 @@
-import service1 from "@/assets/service-1.png";
-import service2 from "@/assets/service-2.png";
-import service3 from "@/assets/service-3.png";
-import service4 from "@/assets/service-4.png";
-import service5 from "@/assets/service-5.png";
-import service6 from "@/assets/service-6.png";
+import service1 from "@/assets/service-1.webp";
+import service2 from "@/assets/service-2.webp";
+import service3 from "@/assets/service-3.webp";
+import service4 from "@/assets/service-4.webp";
+import service5 from "@/assets/service-5.webp";
+import service6 from "@/assets/service-6.webp";
 
 export interface Service {
   number: string;

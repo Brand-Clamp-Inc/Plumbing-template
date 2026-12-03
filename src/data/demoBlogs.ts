@@ -1,7 +1,7 @@
-import bathroomRemodel from "@/assets/bathroom-remodel.jpg";
-import completedKitchen from "@/assets/completed-kitchen.jpg";
-import drainCleaning from "@/assets/drain-cleaning.jpg";
-import faucetRepair from "@/assets/faucet-repair.jpg";
+import bathroomRemodel from "@/assets/bathroom-remodel.webp";
+import completedKitchen from "@/assets/completed-kitchen.webp";
+import drainCleaning from "@/assets/drain-cleaning.webp";
+import faucetRepair from "@/assets/faucet-repair.webp";
 import type { Blog } from "@/hooks/useBlogs";
 
 // Shown only when the database has no published posts, so a fresh demo

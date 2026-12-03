@@ -1,6 +1,6 @@
-import completedBathroom from "@/assets/completed-bathroom.jpg";
-import completedKitchen from "@/assets/completed-kitchen.jpg";
-import drainCleaning from "@/assets/drain-cleaning.jpg";
+import completedBathroom from "@/assets/completed-bathroom.webp";
+import completedKitchen from "@/assets/completed-kitchen.webp";
+import drainCleaning from "@/assets/drain-cleaning.webp";
 import FadeIn from "@/components/FadeIn";
 import { ArrowUpRight } from "lucide-react";
 import { useState } from "react";

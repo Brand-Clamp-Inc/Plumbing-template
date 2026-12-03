@@ -1,4 +1,4 @@
-import plumberTeam from "@/assets/plumber-team.jpg";
+import plumberTeam from "@/assets/plumber-team.webp";
 import CTA from "@/components/CTA";
 import FadeIn from "@/components/FadeIn";
 import Footer from "@/components/Footer";

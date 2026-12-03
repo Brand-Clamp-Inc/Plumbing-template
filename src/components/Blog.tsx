@@ -1,4 +1,4 @@
-import plumberTeam from "@/assets/plumber-team.jpg";
+import plumberTeam from "@/assets/plumber-team.webp";
 import FadeIn from "@/components/FadeIn";
 import { usePublishedBlogs } from "@/hooks/useBlogs";
 import { Link } from "react-router-dom";

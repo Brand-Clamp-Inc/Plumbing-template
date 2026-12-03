@@ -1,4 +1,4 @@
-import plumberTeam from "@/assets/hero-2.png";
+import plumberTeam from "@/assets/hero-2.webp";
 import CounterAnimation from "@/components/CounterAnimation";
 import FadeIn from "@/components/FadeIn";
 import { Link } from "react-router-dom";

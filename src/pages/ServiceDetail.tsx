@@ -13,13 +13,13 @@ import { Link, useParams } from "react-router-dom";
 import { z } from "zod";
 
 // Import images
-import bathroomRemodel from "@/assets/bathroom-remodel.jpg";
-import drainCleaning from "@/assets/drain-cleaning.jpg";
-import faucetRepair from "@/assets/faucet-repair.jpg";
-import heroGrid1 from "@/assets/hero-grid-1.jpg";
-import heroGrid2 from "@/assets/hero-grid-2.jpg";
-import heroGrid3 from "@/assets/hero-grid-3.jpg";
-import plumberTeam from "@/assets/plumber-team.jpg";
+import bathroomRemodel from "@/assets/bathroom-remodel.webp";
+import drainCleaning from "@/assets/drain-cleaning.webp";
+import faucetRepair from "@/assets/faucet-repair.webp";
+import heroGrid1 from "@/assets/hero-grid-1.webp";
+import heroGrid2 from "@/assets/hero-grid-2.webp";
+import heroGrid3 from "@/assets/hero-grid-3.webp";
+import plumberTeam from "@/assets/plumber-team.webp";
 import { useAuth } from "@/hooks/useAuth";
 import { useUserProfile } from "@/hooks/useUserProfile";
 import LazyImage from "@/components/LazyImage";

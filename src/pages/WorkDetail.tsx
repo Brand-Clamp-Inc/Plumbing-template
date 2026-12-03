@@ -7,19 +7,19 @@ import { getShareLinks } from "@/lib/share";
 import { Link, useParams } from "react-router-dom";
 
 // Import images
-import bathroomRemodel from "@/assets/bathroom-remodel.jpg";
-import completedBathroom from "@/assets/completed-bathroom.jpg";
-import completedKitchen from "@/assets/completed-kitchen.jpg";
-import drainCleaning from "@/assets/drain-cleaning.jpg";
-import faucetRepair from "@/assets/faucet-repair.jpg";
-import heroGrid1 from "@/assets/hero-grid-1.jpg";
-import heroGrid2 from "@/assets/hero-grid-2.jpg";
-import heroGrid3 from "@/assets/hero-grid-3.jpg";
-import heroGrid4 from "@/assets/hero-grid-4.jpg";
-import problem1 from "@/assets/problem-1.png";
-import problem2 from "@/assets/problem-11.png";
-import solution1 from "@/assets/solution-1.png";
-import solution2 from "@/assets/solution-11.png";
+import bathroomRemodel from "@/assets/bathroom-remodel.webp";
+import completedBathroom from "@/assets/completed-bathroom.webp";
+import completedKitchen from "@/assets/completed-kitchen.webp";
+import drainCleaning from "@/assets/drain-cleaning.webp";
+import faucetRepair from "@/assets/faucet-repair.webp";
+import heroGrid1 from "@/assets/hero-grid-1.webp";
+import heroGrid2 from "@/assets/hero-grid-2.webp";
+import heroGrid3 from "@/assets/hero-grid-3.webp";
+import heroGrid4 from "@/assets/hero-grid-4.webp";
+import problem1 from "@/assets/problem-1.webp";
+import problem2 from "@/assets/problem-11.webp";
+import solution1 from "@/assets/solution-1.webp";
+import solution2 from "@/assets/solution-11.webp";
 import { site } from "@/config/site";
 import LazyImage from "@/components/LazyImage";
 

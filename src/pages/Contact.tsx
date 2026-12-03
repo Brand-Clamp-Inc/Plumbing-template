@@ -1,4 +1,4 @@
-import contact from "@/assets/contact-1.png";
+import contact from "@/assets/contact-1.webp";
 import FadeIn from "@/components/FadeIn";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";

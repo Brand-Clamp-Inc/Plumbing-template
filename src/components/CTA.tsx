@@ -1,5 +1,5 @@
-import avatar1 from "@/assets/avatar-1.jpg";
-import heroPlumber from "@/assets/hero-plumber.jpg";
+import avatar1 from "@/assets/avatar-1.webp";
+import heroPlumber from "@/assets/hero-plumber.webp";
 import FadeIn from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";

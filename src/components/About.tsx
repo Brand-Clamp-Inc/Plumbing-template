@@ -1,5 +1,5 @@
-import plumberTeam from "@/assets/hero-4.png";
-import plumberTeam1 from "@/assets/hero-41.png";
+import plumberTeam from "@/assets/hero-4.webp";
+import plumberTeam1 from "@/assets/hero-41.webp";
 import FadeIn from "@/components/FadeIn";
 import { Button } from "@/components/ui/button";
 import { CheckCircle, Phone } from "lucide-react";
